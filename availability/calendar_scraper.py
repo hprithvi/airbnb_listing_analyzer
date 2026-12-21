@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 
 import httpx
 
-from db.database import fetch_all, fetch_one, insert_calendar_snapshot
+from db.database import fetch_all, fetch_one, insert_calendar_snapshots, insert_raw_response
 from scraper.auth import get_auth, invalidate_auth
 from scraper.rate_limiter import AsyncRateLimiter, random_user_agent
 
@@ -18,7 +18,7 @@ _MONTHS_TO_FETCH = 6
 
 def _was_recently_scraped(listing_id: str) -> bool:
     row = fetch_one(
-        "SELECT MAX(scraped_at) as last FROM calendar_snapshots WHERE listing_id = ?",
+        "SELECT MAX(scraped_at) as last FROM calendar_snapshots WHERE listing_id = %s",
         (listing_id,),
     )
     if not row or not row["last"]:
@@ -67,6 +67,8 @@ async def _fetch_calendar(
             print(f"  [calendar] Network error for {listing_id}: {exc}")
             return 0
 
+    insert_raw_response(listing_id, "calendar_months", resp.status_code, resp.text)
+
     if resp.status_code == 401:
         invalidate_auth()
         return 0
@@ -77,7 +79,7 @@ async def _fetch_calendar(
 
     data = resp.json()
     scraped_at = datetime.now(timezone.utc).isoformat()
-    count = 0
+    rows = []
 
     for month_data in data.get("calendar_months", []):
         for day in month_data.get("days", []):
@@ -87,15 +89,15 @@ async def _fetch_calendar(
             price_info = day.get("price") or {}
             local_price = price_info.get("local_price")
             price = float(local_price) if local_price is not None else None
-            insert_calendar_snapshot(listing_id, date_str, status, price, scraped_at)
-            count += 1
+            rows.append((listing_id, date_str, status, price, scraped_at))
 
-    return count
+    insert_calendar_snapshots(rows)
+    return len(rows)
 
 
 async def scrape_city_calendar(city: str) -> int:
     rows = fetch_all(
-        "SELECT id FROM listings WHERE city = ? ORDER BY last_seen_at DESC",
+        "SELECT id FROM listings WHERE city = %s ORDER BY last_seen_at DESC",
         (city,),
     )
     listing_ids = [r["id"] for r in rows]

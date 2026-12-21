@@ -51,7 +51,7 @@ CREATE TABLE IF NOT EXISTS booking_events (
     listing_id  TEXT    NOT NULL REFERENCES listings(id),
     date        TEXT    NOT NULL,
     event_type  TEXT    NOT NULL,             -- 'booked' | 'cancelled'
-    detected_at TIMESTAMPTZ DEFAULT NOW()
+    detected_at TIMESTAMPTZ DEFAULT NOW()     -- scraped_at of the snapshot that showed the flip
 );
 
 CREATE TABLE IF NOT EXISTS occupancy_estimates (
@@ -75,3 +75,21 @@ CREATE TABLE IF NOT EXISTS date_booking_predictions (
     predicted_at     TIMESTAMPTZ DEFAULT NOW(),
     UNIQUE(listing_id, date, model_version)
 );
+
+CREATE TABLE IF NOT EXISTS raw_responses (
+    id          SERIAL PRIMARY KEY,
+    listing_id  TEXT    NOT NULL,
+    endpoint    TEXT    NOT NULL,             -- 'calendar_months' | 'pdp_listing_details'
+    status_code INTEGER NOT NULL,
+    body        TEXT,
+    fetched_at  TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS grid_cells_bbox_uq
+    ON grid_cells (city, lat_min, lat_max, lon_min, lon_max, grid_size);
+
+CREATE UNIQUE INDEX IF NOT EXISTS booking_events_uq
+    ON booking_events (listing_id, date, detected_at);
+
+CREATE UNIQUE INDEX IF NOT EXISTS occupancy_estimates_uq
+    ON occupancy_estimates (listing_id, year, month, model_version);

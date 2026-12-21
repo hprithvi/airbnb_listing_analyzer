@@ -8,7 +8,7 @@ from db.database import fetch_all
 def get_listings_df(city: str | None = None) -> pd.DataFrame:
     if city:
         rows = fetch_all(
-            "SELECT * FROM listings WHERE city = ?",
+            "SELECT * FROM listings WHERE city = %s",
             (city,),
         )
     else:
@@ -30,10 +30,10 @@ def get_occupancy_df(city: str | None = None, model_version: str | None = None) 
     conditions = []
     params: list = []
     if city:
-        conditions.append("l.city = ?")
+        conditions.append("l.city = %s")
         params.append(city)
     if model_version:
-        conditions.append("oe.model_version = ?")
+        conditions.append("oe.model_version = %s")
         params.append(model_version)
     if conditions:
         query += " WHERE " + " AND ".join(conditions)

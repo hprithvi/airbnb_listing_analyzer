@@ -19,14 +19,19 @@ MODEL_VERSION_ML = "gbr_v1"
 def _load_booking_data() -> pd.DataFrame:
     rows = fetch_all(
         """
+        WITH latest AS (
+            SELECT DISTINCT ON (listing_id, date) listing_id, date, event_type
+            FROM booking_events
+            ORDER BY listing_id, date, detected_at DESC
+        )
         SELECT
-            be.listing_id,
-            EXTRACT(YEAR FROM be.date::date)::int AS year,
-            EXTRACT(MONTH FROM be.date::date)::int AS month,
+            listing_id,
+            EXTRACT(YEAR FROM date::date)::int AS year,
+            EXTRACT(MONTH FROM date::date)::int AS month,
             COUNT(*) AS booked_days
-        FROM booking_events be
-        WHERE be.event_type = 'booked'
-        GROUP BY be.listing_id, year, month
+        FROM latest
+        WHERE event_type = 'booked'
+        GROUP BY listing_id, year, month
         """
     )
     return pd.DataFrame([dict(r) for r in rows])

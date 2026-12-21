@@ -5,7 +5,7 @@ import json
 
 import httpx
 
-from db.database import fetch_all, upsert_listing_details
+from db.database import fetch_all, insert_raw_response, upsert_listing_details
 from scraper.auth import get_auth, invalidate_auth
 from scraper.rate_limiter import AsyncRateLimiter, random_user_agent
 
@@ -74,6 +74,8 @@ async def scrape_listing_details(
             print(f"  [detail] Network error for {listing_id}: {exc}")
             return False
 
+    insert_raw_response(listing_id, "pdp_listing_details", resp.status_code, resp.text)
+
     if resp.status_code == 401:
         invalidate_auth()
         return False
@@ -90,7 +92,7 @@ async def scrape_listing_details(
 
 async def scrape_city_details(city: str) -> int:
     rows = fetch_all(
-        "SELECT id FROM listings WHERE city = ? ORDER BY last_seen_at DESC",
+        "SELECT id FROM listings WHERE city = %s ORDER BY last_seen_at DESC",
         (city,),
     )
     listing_ids = [r["id"] for r in rows]
