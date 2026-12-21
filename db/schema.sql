@@ -64,3 +64,14 @@ CREATE TABLE IF NOT EXISTS occupancy_estimates (
     model_version       TEXT,
     estimated_at        TIMESTAMPTZ DEFAULT NOW()
 );
+
+CREATE TABLE IF NOT EXISTS date_booking_predictions (
+    id               SERIAL PRIMARY KEY,
+    listing_id       TEXT    NOT NULL REFERENCES listings(id),
+    date             TEXT    NOT NULL,
+    predicted_booked INTEGER NOT NULL,        -- 0 or 1
+    confidence_score REAL    NOT NULL,        -- P(booked), 0.0–1.0
+    model_version    TEXT,
+    predicted_at     TIMESTAMPTZ DEFAULT NOW(),
+    UNIQUE(listing_id, date, model_version)
+);

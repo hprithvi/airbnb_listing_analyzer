@@ -16,6 +16,7 @@ def _get_cities() -> list[str]:
 def run_calendar_scrape():
     from availability.calendar_scraper import scrape_city_calendar
     from analysis.snapshot_diff import run_diff_for_city
+    from analysis.booking_model import run_booking_predictions
 
     cities = _get_cities()
     for city in cities:
@@ -23,6 +24,8 @@ def run_calendar_scrape():
         asyncio.run(scrape_city_calendar(city))
         print(f"[scheduler] Running snapshot diff: {city}")
         run_diff_for_city(city)
+        print(f"[scheduler] Running booking predictions: {city}")
+        run_booking_predictions(city)
 
 
 def run_listing_refresh():

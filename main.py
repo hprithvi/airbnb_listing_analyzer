@@ -56,6 +56,7 @@ def cmd_calendar(args):
 def cmd_analyze(args):
     from analysis.snapshot_diff import run_diff_for_city
     from analysis.occupancy import run_baseline_estimates, run_ml_estimates, train_ml_model
+    from analysis.booking_model import train_booking_model, run_booking_predictions
 
     init_db()
     print(f"[analyze] Running snapshot diff for {args.city}")
@@ -70,6 +71,12 @@ def cmd_analyze(args):
 
     print("[analyze] Running ML occupancy estimates")
     run_ml_estimates()
+
+    print("[analyze] Training booking model")
+    train_booking_model()
+
+    print("[analyze] Running per-date booking predictions")
+    run_booking_predictions(args.city)
 
     print("[analyze] Done")
 

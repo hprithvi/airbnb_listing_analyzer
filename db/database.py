@@ -157,6 +157,28 @@ def upsert_occupancy_estimate(listing_id: str, year: int, month: int,
     conn.close()
 
 
+def upsert_date_booking_prediction(listing_id: str, date: str,
+                                    predicted_booked: int, confidence_score: float,
+                                    model_version: str):
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        INSERT INTO date_booking_predictions
+            (listing_id, date, predicted_booked, confidence_score, model_version)
+        VALUES (%s, %s, %s, %s, %s)
+        ON CONFLICT (listing_id, date, model_version) DO UPDATE SET
+            predicted_booked = EXCLUDED.predicted_booked,
+            confidence_score = EXCLUDED.confidence_score,
+            predicted_at     = NOW()
+        """,
+        (listing_id, date, predicted_booked, confidence_score, model_version),
+    )
+    conn.commit()
+    cur.close()
+    conn.close()
+
+
 def fetch_all(query: str, params: tuple = ()) -> list:
     conn = get_connection()
     cur = conn.cursor()

@@ -1,0 +1,498 @@
+{
+  "requests": [
+    {
+      "n": 1,
+      "endpoint": "room page (Playwright config discovery)",
+      "status": "ok",
+      "note": "hash=5243dc1d86e9 matches_default=True"
+    },
+    {
+      "n": 2,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1719470283378787714 days=182"
+    },
+    {
+      "n": 3,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1719470283378787714 pdp=True"
+    },
+    {
+      "n": 4,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1512350648689157412 days=182"
+    },
+    {
+      "n": 5,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1512350648689157412 pdp=True"
+    },
+    {
+      "n": 6,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1807799914443414200 days=182"
+    },
+    {
+      "n": 7,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1807799914443414200 pdp=True"
+    },
+    {
+      "n": 8,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1764962579911287578 days=182"
+    },
+    {
+      "n": 9,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1764962579911287578 pdp=True"
+    },
+    {
+      "n": 10,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1821554254578026749 days=182"
+    },
+    {
+      "n": 11,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1821554254578026749 pdp=True"
+    },
+    {
+      "n": 12,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1821919163877725515 days=182"
+    },
+    {
+      "n": 13,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1821919163877725515 pdp=True"
+    },
+    {
+      "n": 14,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1709393451388796155 days=182"
+    },
+    {
+      "n": 15,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1709393451388796155 pdp=True"
+    },
+    {
+      "n": 16,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1821820650801326795 days=182"
+    },
+    {
+      "n": 17,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1821820650801326795 pdp=True"
+    },
+    {
+      "n": 18,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "32585360 days=182"
+    },
+    {
+      "n": 19,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "32585360 pdp=True"
+    },
+    {
+      "n": 20,
+      "endpoint": "calendar GraphQL",
+      "status": 200,
+      "note": "1088724410874791609 days=182"
+    },
+    {
+      "n": 21,
+      "endpoint": "room page HTML (details)",
+      "status": 200,
+      "note": "1088724410874791609 pdp=True"
+    }
+  ],
+  "errors": [],
+  "results": {
+    "1719470283378787714": {
+      "url": "https://www.airbnb.co.in/rooms/1719470283378787714",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 106,
+      "blocked": 76,
+      "before_today_ist": 20,
+      "blocked_from_today": 56,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1719470283378787714",
+        "review_count": 35,
+        "review_score": 5,
+        "host_since": "2026-07",
+        "superhost": 1,
+        "amenities": "[\"Hairdryer\", \"Shampoo\", \"Body soap\", \"Hot water\", \"Shower gel\", \"Free washing machine\", \"Hangers\", \"Bed linen\", \"Extra ",
+        "property_type": "Entire rental unit",
+        "description": "\"Welcome to Casa Luna, situated in the heart of Calangute. Just a 5-minute drive",
+        "amenities_count": 53
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 4,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.5495,
+        "lon": 73.7632
+      }
+    },
+    "1512350648689157412": {
+      "url": "https://www.airbnb.co.in/rooms/1512350648689157412",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 125,
+      "blocked": 57,
+      "before_today_ist": 20,
+      "blocked_from_today": 37,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1512350648689157412",
+        "review_count": 62,
+        "review_score": 4.98,
+        "host_since": "2020-12",
+        "superhost": 1,
+        "amenities": "[\"Garden view\", \"Hairdryer\", \"Cleaning products\", \"Shampoo\", \"Conditioner\", \"Body soap\", \"Bidet\", \"Outdoor shower\", \"Hot",
+        "property_type": "Entire serviced apartment",
+        "description": "Some Pros of the Property \nLocation:-\n•Situated right in the Heart of Goa (Calan",
+        "amenities_count": 76
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 4,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.5538,
+        "lon": 73.7599
+      }
+    },
+    "1807799914443414200": {
+      "url": "https://www.airbnb.co.in/rooms/1807799914443414200",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 134,
+      "blocked": 48,
+      "before_today_ist": 20,
+      "blocked_from_today": 28,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1807799914443414200",
+        "review_count": 10,
+        "review_score": 4.9,
+        "host_since": "2026-09",
+        "superhost": 0,
+        "amenities": "[\"Hot water\", \"Washing machine\", \"TV\", \"Air conditioning\", \"Exterior security cameras on property\", \"Wifi\", \"Dedicated w",
+        "property_type": "Entire rental unit",
+        "description": "Welcome to The Boho Hideaway , a stylish and thoughtfully designed 1 BHK apartme",
+        "amenities_count": 12
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 2,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.54914,
+        "lon": 73.76373
+      }
+    },
+    "1764962579911287578": {
+      "url": "https://www.airbnb.co.in/rooms/1764962579911287578",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 82,
+      "blocked": 100,
+      "before_today_ist": 20,
+      "blocked_from_today": 80,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1764962579911287578",
+        "review_count": 20,
+        "review_score": 5,
+        "host_since": "2023-01",
+        "superhost": 1,
+        "amenities": "[\"Resort view\", \"Hairdryer\", \"Shampoo\", \"Hot water\", \"Essentials\", \"Hangers\", \"Bed linen\", \"Extra pillows and blankets\",",
+        "property_type": "Entire rental unit",
+        "description": "“Relax and unwind at Avtara, a stylish and cozy 1-bedroom retreat in Calangute. ",
+        "amenities_count": 36
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 3,
+        "neighbourhood": "Parra",
+        "lat": 15.5512,
+        "lon": 73.7654
+      }
+    },
+    "1821554254578026749": {
+      "url": "https://www.airbnb.co.in/rooms/1821554254578026749",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 162,
+      "blocked": 20,
+      "before_today_ist": 20,
+      "blocked_from_today": 0,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1821554254578026749",
+        "review_count": 14,
+        "review_score": 4.64,
+        "host_since": "2019-03",
+        "superhost": 0,
+        "amenities": "[\"Shampoo\", \"Hot water\", \"Washing machine\", \"Essentials\", \"TV\", \"Air conditioning\", \"Wifi\", \"Kitchen\", \"Fridge\", \"Free p",
+        "property_type": "Entire rental unit",
+        "description": "Enjoy a comfortable stay at Dia Suites, Baga, Goa. This well-appointed Deluxe Su",
+        "amenities_count": 11
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 3,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.5548,
+        "lon": 73.7596
+      }
+    },
+    "1821919163877725515": {
+      "url": "https://www.airbnb.co.in/rooms/1821919163877725515",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 79,
+      "blocked": 103,
+      "before_today_ist": 20,
+      "blocked_from_today": 83,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1821919163877725515",
+        "review_count": 2,
+        "review_score": 5,
+        "host_since": "2025-02",
+        "superhost": 1,
+        "amenities": "[\"Hairdryer\", \"Shampoo\", \"Hot water\", \"Washing machine\", \"Essentials\", \"Hangers\", \"Iron\", \"Ethernet connection\", \"TV\", \"",
+        "property_type": "Entire rental unit",
+        "description": "The whole group will enjoy easy access to everything from this centrally located",
+        "amenities_count": 21
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 2,
+        "bathrooms": 2.0,
+        "max_guests": 5,
+        "neighbourhood": "Arpora",
+        "lat": 15.530571523371906,
+        "lon": 73.76387663947777
+      }
+    },
+    "1709393451388796155": {
+      "url": "https://www.airbnb.co.in/rooms/1709393451388796155",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 34,
+      "blocked": 148,
+      "before_today_ist": 20,
+      "blocked_from_today": 128,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1709393451388796155",
+        "review_count": 38,
+        "review_score": 4.95,
+        "host_since": "2015-11",
+        "superhost": 1,
+        "amenities": "[\"Cleaning products\", \"Body soap\", \"Shower gel\", \"Hangers\", \"Bed linen\", \"Clothes drying rack\", \"TV\", \"Air conditioning\"",
+        "property_type": "Entire rental unit",
+        "description": "Discover the charm of HideAway by Stay To Unwind, our exquisite 2 BHK retreat si",
+        "amenities_count": 26
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 2,
+        "bathrooms": 2.0,
+        "max_guests": 5,
+        "neighbourhood": "Calangute",
+        "lat": 15.544996726692192,
+        "lon": 73.77390783456981
+      }
+    },
+    "1821820650801326795": {
+      "url": "https://www.airbnb.co.in/rooms/1821820650801326795",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 147,
+      "blocked": 35,
+      "before_today_ist": 20,
+      "blocked_from_today": 15,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1821820650801326795",
+        "review_count": 5,
+        "review_score": 5,
+        "host_since": "2016-08",
+        "superhost": 1,
+        "amenities": "[\"Shampoo\", \"Hot water\", \"Hangers\", \"Air conditioning\", \"Ceiling fan\", \"Lock on bedroom door\", \"Exterior security camera",
+        "property_type": "Private room in guest house",
+        "description": "This is a small room for a couple who wants to spend time in goa near the beach.",
+        "amenities_count": 12
+      },
+      "attributes": {
+        "room_type": "PRIVATE_ROOM",
+        "bedrooms": null,
+        "bathrooms": null,
+        "max_guests": 2,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.5496,
+        "lon": 73.75208
+      }
+    },
+    "32585360": {
+      "url": "https://www.airbnb.co.in/rooms/32585360",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 73,
+      "blocked": 109,
+      "before_today_ist": 20,
+      "blocked_from_today": 89,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "32585360",
+        "review_count": 184,
+        "review_score": 4.91,
+        "host_since": "2017-08",
+        "superhost": 1,
+        "amenities": "[\"Garden view\", \"Hairdryer\", \"Cleaning products\", \"Himalaya shampoo\", \"Earth Mama body soap\", \"Hot water\", \"Shower gel\",",
+        "property_type": "Entire apartment",
+        "description": "Our most spacious home: an open studio with a big couch, a queen bed, a dining t",
+        "amenities_count": 55
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 0,
+        "bathrooms": 1.0,
+        "max_guests": 3,
+        "neighbourhood": "Khobra Vaddo, North Goa",
+        "lat": 15.5524,
+        "lon": 73.7552
+      }
+    },
+    "1088724410874791609": {
+      "url": "https://www.airbnb.co.in/rooms/1088724410874791609",
+      "calendar_status": 200,
+      "days": 182,
+      "available": 126,
+      "blocked": 56,
+      "before_today_ist": 20,
+      "blocked_from_today": 36,
+      "days_from_today": 162,
+      "price_present": 0,
+      "first": "2026-12-01",
+      "last": "2027-05-31",
+      "graphql_errors": [],
+      "room_status": 200,
+      "pdp_data_found": true,
+      "details": {
+        "listing_id": "1088724410874791609",
+        "review_count": 144,
+        "review_score": 4.91,
+        "host_since": "2018-10",
+        "superhost": 1,
+        "amenities": "[\"Bath\", \"Hairdryer\", \"Cleaning products\", \"Shampoo\", \"Conditioner\", \"Body soap\", \"Bidet\", \"Hot water\", \"Shower gel\", \"W",
+        "property_type": "Entire serviced apartment",
+        "description": "Luxurious apartment with a private plunge pool  (\"not a bath tub \")completely pr",
+        "amenities_count": 50
+      },
+      "attributes": {
+        "room_type": "ENTIRE_HOME",
+        "bedrooms": 1,
+        "bathrooms": 1.0,
+        "max_guests": 3,
+        "neighbourhood": "Calangute",
+        "lat": 15.54166,
+        "lon": 73.76596
+      }
+    }
+  },
+  "config": {
+    "calendar_hash": "5243dc1d86e9862e69b2dde8ca0dbe7ae8e19134baa8d9272064cb5e183d93bd",
+    "api_key_is_default": true
+  },
+  "total_requests": 21
+}

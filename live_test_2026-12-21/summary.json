@@ -1,0 +1,236 @@
+{
+  "requests": [
+    {
+      "n": 1,
+      "endpoint": "search(httpx)",
+      "url": "https://www.airbnb.co.in/s/Goa--India/homes?ne_lat=15.56&ne_lng=73.78&sw_lat=15.53&sw_lng=73.75&currency=INR&search_type=user_map_move&tab_id=home_tab",
+      "status": 200,
+      "note": "niobe=yes bytes=906334"
+    },
+    {
+      "n": 2,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1719470283378787714 days=None"
+    },
+    {
+      "n": 3,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1512350648689157412 days=None"
+    },
+    {
+      "n": 4,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1807799914443414200 days=None"
+    },
+    {
+      "n": 5,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1764962579911287578 days=None"
+    },
+    {
+      "n": 6,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1821554254578026749 days=None"
+    },
+    {
+      "n": 7,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1821919163877725515 days=None"
+    },
+    {
+      "n": 8,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1709393451388796155 days=None"
+    },
+    {
+      "n": 9,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1821820650801326795 days=None"
+    },
+    {
+      "n": 10,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "32585360 days=None"
+    },
+    {
+      "n": 11,
+      "endpoint": "calendar_months",
+      "url": "https://www.airbnb.com/api/v2/calendar_months",
+      "status": 404,
+      "note": "1088724410874791609 days=None"
+    },
+    {
+      "n": 12,
+      "endpoint": "pdp_listing_details",
+      "url": "https://www.airbnb.com/api/v2/pdp_listing_details/1719470283378787714",
+      "status": 404,
+      "note": "1719470283378787714"
+    },
+    {
+      "n": 13,
+      "endpoint": "pdp_listing_details",
+      "url": "https://www.airbnb.com/api/v2/pdp_listing_details/1512350648689157412",
+      "status": 404,
+      "note": "1512350648689157412"
+    }
+  ],
+  "errors": [],
+  "listings": [
+    {
+      "id": "1719470283378787714",
+      "lat": 15.5495,
+      "lon": 73.7632,
+      "bedrooms": 1,
+      "nightly_price": 4600.0,
+      "url": "https://www.airbnb.co.in/rooms/1719470283378787714"
+    },
+    {
+      "id": "1512350648689157412",
+      "lat": 15.5538,
+      "lon": 73.7599,
+      "bedrooms": 1,
+      "nightly_price": 4950.0,
+      "url": "https://www.airbnb.co.in/rooms/1512350648689157412"
+    },
+    {
+      "id": "1807799914443414200",
+      "lat": 15.54914,
+      "lon": 73.76373,
+      "bedrooms": 1,
+      "nightly_price": 4351.34,
+      "url": "https://www.airbnb.co.in/rooms/1807799914443414200"
+    },
+    {
+      "id": "1764962579911287578",
+      "lat": 15.5512,
+      "lon": 73.7654,
+      "bedrooms": 1,
+      "nightly_price": 4185.0,
+      "url": "https://www.airbnb.co.in/rooms/1764962579911287578"
+    },
+    {
+      "id": "1821554254578026749",
+      "lat": 15.5548,
+      "lon": 73.7596,
+      "bedrooms": 1,
+      "nightly_price": 6079.8,
+      "url": "https://www.airbnb.co.in/rooms/1821554254578026749"
+    },
+    {
+      "id": "1821919163877725515",
+      "lat": 15.530571523371906,
+      "lon": 73.76387663947777,
+      "bedrooms": 2,
+      "nightly_price": 7499.0,
+      "url": "https://www.airbnb.co.in/rooms/1821919163877725515"
+    },
+    {
+      "id": "1709393451388796155",
+      "lat": 15.544996726692192,
+      "lon": 73.77390783456981,
+      "bedrooms": 2,
+      "nightly_price": 10743.55,
+      "url": "https://www.airbnb.co.in/rooms/1709393451388796155"
+    },
+    {
+      "id": "1821820650801326795",
+      "lat": 15.5496,
+      "lon": 73.75208,
+      "bedrooms": null,
+      "nightly_price": 1380.0,
+      "url": "https://www.airbnb.co.in/rooms/1821820650801326795"
+    },
+    {
+      "id": "32585360",
+      "lat": 15.5524,
+      "lon": 73.7552,
+      "bedrooms": null,
+      "nightly_price": 6900.0,
+      "url": "https://www.airbnb.co.in/rooms/32585360"
+    },
+    {
+      "id": "1088724410874791609",
+      "lat": 15.54166,
+      "lon": 73.76596,
+      "bedrooms": 1,
+      "nightly_price": 8506.5,
+      "url": "https://www.airbnb.co.in/rooms/1088724410874791609"
+    }
+  ],
+  "calendar": {
+    "1719470283378787714": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1512350648689157412": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1807799914443414200": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1764962579911287578": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1821554254578026749": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1821919163877725515": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1709393451388796155": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1821820650801326795": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "32585360": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1088724410874791609": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    }
+  },
+  "details": {
+    "1719470283378787714": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    },
+    "1512350648689157412": {
+      "status": 404,
+      "body_head": "{\"error_code\":404,\"error_type\":\"route_not_found\",\"error_message\":\"Route not found\"}"
+    }
+  },
+  "started_at": "2026-12-21T12:01:39.429210+00:00",
+  "search_url": "https://www.airbnb.co.in/s/Goa--India/homes?ne_lat=15.56&ne_lng=73.78&sw_lat=15.53&sw_lng=73.75&currency=INR&search_type=user_map_move&tab_id=home_tab",
+  "discovery_method": "httpx",
+  "search_results_total": 18,
+  "finished_at": "2026-12-21T12:02:36.623209+00:00",
+  "total_requests": 13
+}
