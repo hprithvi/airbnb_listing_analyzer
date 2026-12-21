@@ -1,0 +1,649 @@
+{
+ "data": {
+  "node": {
+   "__typename": "DemandStayListing",
+   "pdpAvailabilityCalendar": {
+    "__typename": "PdpAvailabilityCalendarOutput",
+    "calendarMonths": [
+     {
+      "__typename": "PdpCalendarMonth",
+      "month": 12,
+      "year": 2026,
+      "days": [
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-01",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-02",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-03",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-04",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-05",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-06",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-07",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-08",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-09",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-10",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-11",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-12",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-13",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-14",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-15",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-16",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-17",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-18",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-19",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-20",
+        "available": false,
+        "bookable": null,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-21",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-22",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-23",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-24",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-25",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-26",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-27",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-28",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-29",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-30",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2026-12-31",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       }
+      ]
+     },
+     {
+      "__typename": "PdpCalendarMonth",
+      "month": 1,
+      "year": 2027,
+      "days": [
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-01",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-02",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-03",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-04",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-05",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-06",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-07",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-08",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-09",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 1,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-10",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-11",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-12",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-13",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-14",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-15",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-16",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-17",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-18",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-19",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-20",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-21",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-22",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-23",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-24",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-25",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-26",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-27",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-28",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-29",
+        "available": false,
+        "bookable": false,
+        "availableForCheckin": false,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-30",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": false,
+        "minNights": 2,
+        "maxNights": 1125
+       },
+       {
+        "__typename": "PdpCalendarDay",
+        "calendarDate": "2027-01-31",
+        "available": true,
+        "bookable": true,
+        "availableForCheckin": true,
+        "availableForCheckout": true,
+        "minNights": 2,
+        "maxNights": 1125
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "extensions": {
+  "traceId": "4qXQmYqJ008MAS1Ky_oNng=="
+ }
+}

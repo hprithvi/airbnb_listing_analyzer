@@ -79,7 +79,7 @@ CREATE TABLE IF NOT EXISTS date_booking_predictions (
 CREATE TABLE IF NOT EXISTS raw_responses (
     id          SERIAL PRIMARY KEY,
     listing_id  TEXT    NOT NULL,
-    endpoint    TEXT    NOT NULL,             -- 'calendar_months' | 'pdp_listing_details'
+    endpoint    TEXT    NOT NULL,             -- 'calendar_graphql' | 'room_page'
     status_code INTEGER NOT NULL,
     body        TEXT,
     fetched_at  TIMESTAMPTZ DEFAULT NOW()
