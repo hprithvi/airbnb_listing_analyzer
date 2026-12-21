@@ -24,7 +24,7 @@ def get_cities() -> list[str]:
 
 def get_neighbourhoods(city: str) -> list[str]:
     rows = fetch_all(
-        "SELECT DISTINCT neighbourhood FROM listings WHERE city = ? AND neighbourhood IS NOT NULL ORDER BY neighbourhood",
+        "SELECT DISTINCT neighbourhood FROM listings WHERE city = %s AND neighbourhood IS NOT NULL ORDER BY neighbourhood",
         (city,),
     )
     return [r["neighbourhood"] for r in rows]

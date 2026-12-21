@@ -1,24 +1,25 @@
 from __future__ import annotations
 
-import asyncio
 from datetime import datetime, timedelta, timezone
 
 import httpx
 
-from db.database import fetch_all, fetch_one, insert_calendar_snapshot
-from scraper.auth import get_auth, invalidate_auth
-from scraper.rate_limiter import AsyncRateLimiter, random_user_agent
+from db.database import fetch_all, fetch_one, insert_calendar_snapshots, insert_raw_response
+from scraper.pdp_client import (
+    calendar_errors,
+    default_config,
+    discover_pdp_config,
+    fetch_calendar_json,
+    parse_calendar,
+)
+from scraper.rate_limiter import AsyncRateLimiter
 
-_BASE_URL = "https://www.airbnb.com/api/v2/calendar_months"
-_CURRENCY = "INR"
-_LOCALE = "en-IN"
 _SKIP_IF_SCRAPED_WITHIN_HOURS = 20
-_MONTHS_TO_FETCH = 6
 
 
 def _was_recently_scraped(listing_id: str) -> bool:
     row = fetch_one(
-        "SELECT MAX(scraped_at) as last FROM calendar_snapshots WHERE listing_id = ?",
+        "SELECT MAX(scraped_at) as last FROM calendar_snapshots WHERE listing_id = %s",
         (listing_id,),
     )
     if not row or not row["last"]:
@@ -30,84 +31,65 @@ def _was_recently_scraped(listing_id: str) -> bool:
     return last_dt > cutoff
 
 
+async def _load_config(listing_id: str, rate_limiter: AsyncRateLimiter) -> dict:
+    async with rate_limiter.throttle():
+        try:
+            return await discover_pdp_config(listing_id)
+        except Exception as exc:
+            print(f"  [calendar] Config discovery failed, using defaults: {exc}")
+            return default_config()
+
+
 async def _fetch_calendar(
     listing_id: str,
     rate_limiter: AsyncRateLimiter,
     client: httpx.AsyncClient,
+    config: dict,
 ) -> int:
     if _was_recently_scraped(listing_id):
         return 0
 
-    auth = await get_auth()
-    headers = {
-        "x-airbnb-api-key": auth["api_key"],
-        "User-Agent": random_user_agent(),
-        "Accept": "application/json",
-        "Accept-Language": "en-IN,en;q=0.9",
-        "Referer": f"https://www.airbnb.com/rooms/{listing_id}",
-    }
-    cookies = auth["cookies"]
-
-    now = datetime.now(timezone.utc)
-    params = {
-        "listing_id": listing_id,
-        "month": now.month,
-        "year": now.year,
-        "count": _MONTHS_TO_FETCH,
-        "locale": _LOCALE,
-        "currency": _CURRENCY,
-    }
-
     async with rate_limiter.throttle():
         try:
-            resp = await client.get(
-                _BASE_URL, params=params, headers=headers, cookies=cookies, timeout=30
-            )
+            resp = await fetch_calendar_json(client, listing_id, config)
         except httpx.RequestError as exc:
             print(f"  [calendar] Network error for {listing_id}: {exc}")
             return 0
 
-    if resp.status_code == 401:
-        invalidate_auth()
-        return 0
+    insert_raw_response(listing_id, "calendar_graphql", resp.status_code, resp.text)
 
     if resp.status_code != 200:
         print(f"  [calendar] HTTP {resp.status_code} for {listing_id}")
         return 0
 
     data = resp.json()
-    scraped_at = datetime.now(timezone.utc).isoformat()
-    count = 0
+    errors = calendar_errors(data)
+    if errors:
+        print(f"  [calendar] GraphQL errors for {listing_id}: {errors}")
 
-    for month_data in data.get("calendar_months", []):
-        for day in month_data.get("days", []):
-            date_str = day.get("date")
-            available = day.get("available", False)
-            status = "available" if available else "blocked"
-            price_info = day.get("price") or {}
-            local_price = price_info.get("local_price")
-            price = float(local_price) if local_price is not None else None
-            insert_calendar_snapshot(listing_id, date_str, status, price, scraped_at)
-            count += 1
-
-    return count
+    rows = parse_calendar(data, listing_id, datetime.now(timezone.utc).isoformat())
+    insert_calendar_snapshots([(r["listing_id"], r["date"], r["status"], r["price"], r["scraped_at"]) for r in rows])
+    return len(rows)
 
 
 async def scrape_city_calendar(city: str) -> int:
     rows = fetch_all(
-        "SELECT id FROM listings WHERE city = ? ORDER BY last_seen_at DESC",
+        "SELECT id FROM listings WHERE city = %s ORDER BY last_seen_at DESC",
         (city,),
     )
     listing_ids = [r["id"] for r in rows]
     print(f"  Scraping calendar for {len(listing_ids)} listings in {city}")
+    if not listing_ids:
+        return 0
 
     rate_limiter = AsyncRateLimiter(concurrency=1, min_delay=3.0, max_delay=5.0)
+    config = await _load_config(listing_ids[0], rate_limiter)
     total_days = 0
     scraped_listings = 0
 
     async with httpx.AsyncClient() as client:
         for i, lid in enumerate(listing_ids, 1):
-            days = await _fetch_calendar(lid, rate_limiter, client)
+            days = await _fetch_calendar(lid, rate_limiter, client, config)
             if days > 0:
                 scraped_listings += 1
                 total_days += days

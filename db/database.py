@@ -46,6 +46,8 @@ def upsert_grid_cell(city: str, lat_min: float, lat_max: float,
         """
         INSERT INTO grid_cells (city, lat_min, lat_max, lon_min, lon_max, grid_size)
         VALUES (%s, %s, %s, %s, %s, %s)
+        ON CONFLICT (city, lat_min, lat_max, lon_min, lon_max, grid_size)
+            DO UPDATE SET city = EXCLUDED.city
         RETURNING id
         """,
         (city, lat_min, lat_max, lon_min, lon_max, grid_size),
@@ -110,29 +112,32 @@ def upsert_listing_details(details: dict):
     conn.close()
 
 
-def insert_calendar_snapshot(listing_id: str, date: str, status: str,
-                              price: float, scraped_at: str):
+def insert_calendar_snapshots(rows: list[tuple]):
     conn = get_connection()
     cur = conn.cursor()
-    cur.execute(
+    cur.executemany(
         """
         INSERT INTO calendar_snapshots (listing_id, date, status, price, scraped_at)
         VALUES (%s, %s, %s, %s, %s)
         ON CONFLICT (listing_id, date, scraped_at) DO NOTHING
         """,
-        (listing_id, date, status, price, scraped_at),
+        rows,
     )
     conn.commit()
     cur.close()
     conn.close()
 
 
-def insert_booking_event(listing_id: str, date: str, event_type: str):
+def insert_booking_event(listing_id: str, date: str, event_type: str, detected_at: str):
     conn = get_connection()
     cur = conn.cursor()
     cur.execute(
-        "INSERT INTO booking_events (listing_id, date, event_type) VALUES (%s, %s, %s)",
-        (listing_id, date, event_type),
+        """
+        INSERT INTO booking_events (listing_id, date, event_type, detected_at)
+        VALUES (%s, %s, %s, %s)
+        ON CONFLICT (listing_id, date, detected_at) DO NOTHING
+        """,
+        (listing_id, date, event_type, detected_at),
     )
     conn.commit()
     cur.close()
@@ -149,6 +154,10 @@ def upsert_occupancy_estimate(listing_id: str, year: int, month: int,
         INSERT INTO occupancy_estimates
             (listing_id, year, month, estimated_occupancy, confidence_score, model_version)
         VALUES (%s, %s, %s, %s, %s, %s)
+        ON CONFLICT (listing_id, year, month, model_version) DO UPDATE SET
+            estimated_occupancy = EXCLUDED.estimated_occupancy,
+            confidence_score    = EXCLUDED.confidence_score,
+            estimated_at        = NOW()
         """,
         (listing_id, year, month, estimated_occupancy, confidence_score, model_version),
     )
@@ -173,6 +182,21 @@ def upsert_date_booking_prediction(listing_id: str, date: str,
             predicted_at     = NOW()
         """,
         (listing_id, date, predicted_booked, confidence_score, model_version),
+    )
+    conn.commit()
+    cur.close()
+    conn.close()
+
+
+def insert_raw_response(listing_id: str, endpoint: str, status_code: int, body: str):
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        INSERT INTO raw_responses (listing_id, endpoint, status_code, body)
+        VALUES (%s, %s, %s, %s)
+        """,
+        (listing_id, endpoint, status_code, body),
     )
     conn.commit()
     cur.close()
